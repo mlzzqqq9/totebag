@@ -77,7 +77,7 @@ const thumbnails: Record<string, { src: string; alt: string }> = {
     <div class="container">
       <div class="row g-4">
         {articles.map(art => {
-          const thumb = thumbnails[art.slug] || {
+          const thumb = (art.autoCover ? { src: art.autoCover, alt: art.autoCoverAlt || art.h1 } : thumbnails[art.slug]) || {
             src: '/media/lifestyle-tote-bag-green-energy.webp',
             alt: art.h1
           };

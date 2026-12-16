@@ -157,7 +157,9 @@ function getArticleImages(art: typeof naskah) {
   return { img1, img2 };
 }
 
-const { img1, img2 } = getArticleImages(naskah);
+const legacyImages = getArticleImages(naskah);
+const img1 = naskah.autoCover ? { src: naskah.autoCover, alt: naskah.autoCoverAlt || naskah.h1, caption: 'Ilustrasi AI untuk panduan pemilihan produk, bukan dokumentasi pesanan.' } : legacyImages.img1;
+const img2 = legacyImages.img2;
 
 // Format FAQs for FAQAccordion component
 const faqItems = naskah.faqs.map((f, idx) => ({
@@ -228,7 +230,7 @@ const faqItems = naskah.faqs.map((f, idx) => ({
           </figure>
 
           <!-- Direct Answer Callout Box (AEO Direct Answer) -->
-          {naskah.directAnswer && (
+          {naskah.directAnswer && !naskah.autoCover && (
             <div class="p-4 rounded-4 bg-surface-alt border-start border-4 border-success mb-4 shadow-sm">
               <div class="fw-bold text-dark mb-2 d-flex align-items-center gap-2">
                 <span class="badge bg-success text-white">Ringkasan Inti</span>
@@ -264,7 +266,8 @@ const faqItems = naskah.faqs.map((f, idx) => ({
             <Fragment set:html={naskah.bodyHtml} />
           </div>
 
-          <!-- Foto 2: Secondary Distinct Technical / Workshop Illustration with Alt Text & Caption -->
+          <!-- Foto pendukung lama -->
+          {!naskah.autoCover && (
           <figure class="my-5 p-2 rounded-4 bg-white border shadow-sm">
             <img 
               src={img2.src} 
@@ -279,6 +282,7 @@ const faqItems = naskah.faqs.map((f, idx) => ({
               <span class="d-block text-secondary" style="font-size: 0.78rem;">Alt text: &ldquo;{img2.alt}&rdquo;</span>
             </figcaption>
           </figure>
+          )}
 
           <!-- FAQ Accordion section if questions exist -->
           {faqItems.length > 0 && (

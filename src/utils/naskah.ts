@@ -3,6 +3,8 @@ import path from 'node:path';
 import { marked } from 'marked';
 
 export interface NaskahItem {
+  autoCover?: string;
+  autoCoverAlt?: string;
   id: string;
   batch: string;
   jadwal: string;
@@ -241,6 +243,9 @@ export function parseNaskahContent(content: string, filename: string): NaskahIte
     directAnswer,
     bodyHtml,
     bodyMarkdown,
+    // SAKA_AUTO_COVER_V1
+    autoCover: /\*\*Saka auto publish:\*\*\s*yes\s*$/m.test(content) ? (content.match(/\*\*Cover:\*\*\s*([^\r\n]+)/)?.[1]?.trim() || undefined) : undefined,
+    autoCoverAlt: content.match(/\*\*Alt cover:\*\*\s*([^\r\n]+)/)?.[1]?.trim(),
     faqs,
     toc,
     schemaJson,
@@ -310,6 +315,8 @@ export const ACTIVE_BLOG_SLUGS = [
 
 export function getBlogArticles(): NaskahItem[] {
   const all = getAllNaskah();
-  return all.filter(item => item.url.startsWith('/blog/') && ACTIVE_BLOG_SLUGS.includes(item.slug));
+  const active = all.filter(item => item.url.startsWith('/blog/') && (ACTIVE_BLOG_SLUGS.includes(item.slug) || item.autoCover));
+  const fresh = active.filter(item => item.autoCover).sort((a,b) => b.jadwal.localeCompare(a.jadwal) || Number(b.id)-Number(a.id));
+  return [...fresh, ...active.filter(item => !item.autoCover)];
 }
 

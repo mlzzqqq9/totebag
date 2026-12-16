@@ -2495,6 +2495,21 @@ export const portfolioItems: PortfolioItem[] = [
 
 export const articles: Article[] = [
   {
+  "slug": "tote-bag-kanvas-custom-perusahaan",
+  "title": "Tote Bag Kanvas Custom Perusahaan untuk Pengadaan Kantor",
+  "excerpt": "Pilih tote bag kanvas custom perusahaan sesuai bahan, ukuran, logo, jumlah dan jadwal produksi. Minta penawaran resmi dan mockup digital gratis.",
+  "directAnswer": "Harga tote bag kanvas custom perusahaan ditentukan oleh jenis kain, ukuran, konstruksi, teknik logo, jumlah pesanan, aksesori dan tenggat produksi yang disepakati.",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "readTime": "7 menit baca",
+  "authorId": "m-maulana-ishaq",
+  "authorName": "M. Maulana Ishaq",
+  "category": "Corporate & B2B",
+  "imageUrl": "/media/tote-bag-kanvas-custom-perusahaan-cover.webp",
+  "altText": "Ilustrasi tote bag kanvas custom perusahaan untuk pengadaan kantor dengan model polos dan kombinasi warna",
+  "tableOfContents": []
+},
+  {
     slug: 'canvas-vs-blacu-mana-yang-lebih-cocok',
     title: 'Canvas vs Blacu: Mana yang Lebih Cocok untuk Tote Bag Anda?',
     excerpt: 'Perbandingan objektif karakteristik kain, ketahanan beban, kompatibilitas teknik cetak, dan kesesuaian anggaran untuk pengadaan tas merchandise B2B.',
