@@ -1,0 +1,78 @@
+---
+import { officialProductionEstimates, getCorporateWhatsAppUrl } from '@/data/siteData';
+
+interface Props {
+  headingLevel?: 'h2' | 'h3';
+  id?: string;
+}
+
+const { headingLevel = 'h2', id = 'estimasi-produksi' } = Astro.props;
+const HeadingTag = headingLevel;
+const waUrl = getCorporateWhatsAppUrl();
+---
+
+<div class="p-4 p-lg-5 rounded-4 bg-white border shadow-sm" id={id}>
+  <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
+    <div>
+      <span class="badge-accent mb-2">PERENCANAAN PENGADAAN</span>
+      <HeadingTag class="h4 fw-bold text-dark mb-1">Estimasi Waktu Produksi Tote Bag Custom</HeadingTag>
+    </div>
+    <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-2 rounded-pill small">
+      Kapasitas 500 hingga 5.000 pcs
+    </span>
+  </div>
+
+  <p class="text-muted mb-4" style="line-height: 1.7; font-size: 1rem;">
+    Kami mampu menangani pesanan tote bag custom untuk kebutuhan pengadaan perusahaan dalam jumlah 500 hingga 5.000 pcs. Berikut estimasi waktu produksi sebagai acuan perencanaan pengadaan.
+  </p>
+
+  <div class="table-responsive mb-3" style="overflow-x: auto;">
+    <table class="table table-bordered align-middle mb-0">
+      <caption class="visually-hidden">
+        Tabel estimasi waktu produksi tote bag custom untuk jumlah pesanan 500, 1.000, dan 5.000 pcs
+      </caption>
+      <thead class="table-light">
+        <tr>
+          <th scope="col" class="py-3 px-3">Jumlah pesanan</th>
+          <th scope="col" class="py-3 px-3">Estimasi waktu produksi</th>
+          <th scope="col" class="py-3 px-3">Koordinasi kebutuhan</th>
+        </tr>
+      </thead>
+      <tbody>
+        {officialProductionEstimates.map(row => (
+          <tr>
+            <td class="py-3 px-3 fw-bold text-dark">{row.qty}</td>
+            <td class="py-3 px-3 fw-semibold text-brand">{row.duration}</td>
+            <td class="py-3 px-3 text-muted">{row.coordination}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <p class="small text-muted mb-4" style="line-height: 1.7;">
+    Estimasi bukan jaminan tanggal selesai. Waktu aktual dapat menyesuaikan material, spesifikasi, personalisasi dan kondisi produksi. Sampaikan tanggal acara dan lokasi tujuan sejak awal agar jadwal produksi dan pengiriman dapat dikoordinasikan. Estimasi pengiriman dikonfirmasi secara terpisah.
+  </p>
+
+  <div class="d-flex flex-wrap gap-3 align-items-center">
+    <a
+      href={waUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-brand py-2 px-4 fw-semibold d-inline-flex align-items-center gap-2"
+      style="min-height: 44px;"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+        <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.364 2.76 1.057 3.96L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326z"/>
+      </svg>
+      <span>Konsultasikan Deadline dan Quotation</span>
+    </a>
+    <a
+      href="/panduan-produksi-tote-bag/#garansi-produk"
+      class="btn btn-brand-outline py-2 px-3 fw-semibold d-inline-flex align-items-center"
+      style="min-height: 44px;"
+    >
+      Lihat Prosedur QC &amp; Garansi
+    </a>
+  </div>
+</div>

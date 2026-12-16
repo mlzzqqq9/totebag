@@ -136,6 +136,9 @@ export interface CityService {
 
 export const businessProfile = {
   name: "Tote Bag Custom B2B",
+  brandName: "Totebag.web.id",
+  legalEntity: "CV. Saudagar Kaya Abadi",
+  legalStatement: "Totebag.web.id merupakan bagian dari CV. Saudagar Kaya Abadi, badan usaha dengan legalitas resmi.",
   domain: "https://totebag.web.id",
   whatsappNumber: "6282131087971",
   whatsappFormatted: "+62 821-3108-7971",
@@ -149,6 +152,24 @@ export const businessProfile = {
   subTagline: "Berbasis di Malang dengan Layanan Pemesanan & Pengiriman Antarkota ke Seluruh Indonesia",
   consultationNote: "Konsultasikan kebutuhan bahan, ukuran, dan mock up desain gratis langsung dengan tim produksi.",
 };
+
+export const officialProductionEstimates = [
+  {
+    qty: "500 pcs",
+    duration: "7–14 hari",
+    coordination: "Jadwal kebutuhan dapat dikonsultasikan."
+  },
+  {
+    qty: "1.000 pcs",
+    duration: "7–21 hari",
+    coordination: "Jadwal kebutuhan dapat dikonsultasikan."
+  },
+  {
+    qty: "5.000 pcs",
+    duration: "Sekitar 21–30 hari",
+    coordination: "Konfirmasi jadwal dengan admin."
+  }
+];
 
 export const categories: Category[] = [
   {
@@ -2815,6 +2836,42 @@ export const satinFaqs: FAQItem[] = [
 
 export const corporateFaqs: FAQItem[] = [
   {
+    id: 'faq-corp-kapasitas',
+    question: 'Apakah vendor mampu menangani pesanan tote bag 500 hingga 5.000 pcs?',
+    answer: 'Ya. Totebag.web.id mampu menangani pesanan 500, 1.000 hingga 5.000 pcs untuk kebutuhan pengadaan perusahaan, seminar dan instansi. Jadwal produksi dikonfirmasi sesuai spesifikasi serta kebutuhan pemesan.',
+    category: 'pemesanan'
+  },
+  {
+    id: 'faq-corp-legalitas-resmi',
+    question: 'Apakah Totebag.web.id memiliki legalitas resmi?',
+    answer: 'Ya. Totebag.web.id merupakan bagian dari CV. Saudagar Kaya Abadi yang memiliki legalitas resmi. Hubungi admin untuk mengoordinasikan kebutuhan dokumen pendukung pengadaan.',
+    category: 'pemesanan'
+  },
+  {
+    id: 'faq-corp-estimasi-waktu',
+    question: 'Berapa lama pengerjaan tote bag custom 500, 1.000 atau 5.000 pcs?',
+    answer: 'Estimasi produksi 500 pcs adalah 7–14 hari, 1.000 pcs adalah 7–21 hari, dan 5.000 pcs sekitar 21–30 hari. Jadwal aktual dikonfirmasi berdasarkan spesifikasi dan kondisi produksi.',
+    category: 'pemesanan'
+  },
+  {
+    id: 'faq-corp-deadline',
+    question: 'Apakah pesanan bisa selesai sebelum deadline acara?',
+    answer: 'Bisa dikoordinasikan. Sampaikan tanggal barang dibutuhkan, jumlah pesanan, spesifikasi dan tujuan pengiriman kepada admin. Kelayakan jadwal dikonfirmasi sebelum pemesanan.',
+    category: 'pemesanan'
+  },
+  {
+    id: 'faq-corp-garansi-cacat',
+    question: 'Bagaimana jika terdapat produk cacat saat diterima?',
+    answer: 'Kami melakukan QC sebelum pengiriman. Jika ditemukan produk cacat saat diterima, tersedia penanganan berupa perbaikan atau penggantian melalui koordinasi admin. Produk tambahan dapat disediakan pada kondisi tertentu sesuai kesepakatan.',
+    category: 'umum'
+  },
+  {
+    id: 'faq-corp-repeat-order',
+    question: 'Apakah bisa melakukan repeat order dengan spesifikasi identik?',
+    answer: 'Bisa diajukan melalui admin dengan menyampaikan informasi pesanan sebelumnya. Spesifikasi dan ketersediaan material dikonfirmasi kembali sebelum produksi.',
+    category: 'pemesanan'
+  },
+  {
     id: 'faq-corp-tujuan',
     question: 'Mengapa perusahaan membutuhkan tote bag custom?',
     answer: 'Tote bag custom di niche pengadaan kami berfungsi sebagai merchandise onboarding kit karyawan baru, tas seminar & rapat kerja tahunan, souvenir pameran dagang (expo), serta corporate gift untuk memperkuat citra profesional brand di hadapan klien dan mitra strategis.',
@@ -2830,12 +2887,6 @@ export const corporateFaqs: FAQItem[] = [
     id: 'faq-corp-harga',
     question: 'Berapa harga tote bag perusahaan dan bagaimana penyesuaian anggarannya?',
     answer: 'Harga tote bag perusahaan dihitung bertingkat mengikuti kuantiti (qty) order, pilihan bahan, dan opsi cetak. Kami memahami bahwa setiap divisi HRD dan Procurement memiliki pagu anggaran tertentu, sehingga harga custom selalu bisa disesuaikan dengan alokasi budget pengadaan kantor Anda. Silakan hubungi admin kami via WhatsApp untuk mendapatkan Surat Penawaran Resmi (Quotation) lengkap.',
-    category: 'pemesanan'
-  },
-  {
-    id: 'faq-corp-legalitas',
-    question: 'Apakah pengadaan perusahaan dilengkapi invoice dan dokumen resmi B2B?',
-    answer: 'Ya, kami melayani transaksi pengadaan B2B resmi dengan kelengkapan invoice penagihan resmi, kuitansi bermaterai, dan dokumen pendukung tender pengadaan kantor.',
     category: 'pemesanan'
   },
   {
@@ -2929,7 +2980,7 @@ export const faqs: FAQItem[] = [
   {
     id: 'faq-leadtime',
     question: 'Berapa lama estimasi waktu pengerjaan produksi tote bag?',
-    answer: 'Rata-rata waktu pengerjaan berkisar antara 7 hingga 14 hari kerja setelah approval mock-up desain final dan konfirmasi DP. Untuk pesanan kilat (rush order) di bawah 7 hari, silakan konsultasikan jadwal operasional mesin jahit kami melalui WhatsApp.',
+    answer: 'Estimasi waktu produksi 500 pcs adalah 7–14 hari, 1.000 pcs adalah 7–21 hari, dan 5.000 pcs sekitar 21–30 hari. Waktu aktual dapat menyesuaikan material, spesifikasi, personalisasi dan kondisi produksi. Sampaikan tanggal acara kepada admin untuk koordinasi jadwal.',
     category: 'pemesanan'
   },
   {
@@ -3351,6 +3402,29 @@ export function getWhatsAppUrl(context: {
   }
 
   text += `Mohon info ketersediaan antrean jadwal produksi dan estimasi biayanya. Terima kasih.`;
+
+  return `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
+}
+
+export function getCorporateWhatsAppUrl(context?: {
+  companyName?: string;
+  estimatedQty?: string | number;
+  materialModel?: string;
+  brandingNeed?: string;
+  neededDate?: string;
+  city?: string;
+}) {
+  const number = businessProfile.whatsappNumber;
+  const text = [
+    'Halo admin Totebag, saya ingin meminta penawaran pengadaan tote bag custom.',
+    `Nama perusahaan: ${context?.companyName ?? ''}`,
+    `Jumlah pesanan: ${context?.estimatedQty ?? ''}`,
+    `Material/model: ${context?.materialModel ?? ''}`,
+    `Kebutuhan branding: ${context?.brandingNeed ?? ''}`,
+    `Tanggal barang dibutuhkan: ${context?.neededDate ?? ''}`,
+    `Kota tujuan: ${context?.city ?? ''}`,
+    'Mohon informasi estimasi produksi dan quotation.'
+  ].join('\n');
 
   return `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
 }

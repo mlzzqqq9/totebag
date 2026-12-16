@@ -2,6 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/layout/Breadcrumbs.astro';
 import ProductCard from '@/components/ui/ProductCard.astro';
+import CorporateProcurementSummary from '@/components/ui/CorporateProcurementSummary.astro';
 import { categories, products, getWhatsAppUrl } from '@/data/siteData';
 
 const breadcrumbs = [
@@ -73,9 +74,10 @@ const collectionSchema = {
     </div>
   </section>
 
-  <!-- Product Grid -->
+      <!-- Product Grid -->
   <section class="section-space pt-4">
     <div class="container">
+      <CorporateProcurementSummary categoryName="Semua Katalog Tote Bag Custom" />
       <div class="row g-4">
         {products.map(prod => (
           <div class="col-12 col-sm-6 col-lg-4">

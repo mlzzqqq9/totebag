@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/layout/Breadcrumbs.astro';
+import CorporateProcurementSummary from '@/components/ui/CorporateProcurementSummary.astro';
 
 const breadcrumbs = [
   { name: 'Beranda', url: '/' },
@@ -449,6 +450,8 @@ const ecoBrands = [
           <span class="badge bg-light text-dark border px-3 py-2 rounded-pill small">MOQ Standar: 50 Pcs per Desain</span>
         </div>
       </div>
+
+      <CorporateProcurementSummary categoryName="Tote Bag Canvas Custom" />
 
       <!-- Grid 6 Model Marketplace Cards -->
       <div class="row g-4 mb-5">

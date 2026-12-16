@@ -25,7 +25,8 @@ const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": "https://totebag.web.id/#organization",
-  "name": "Tote Bag Custom Malang",
+  "name": "Totebag.web.id",
+  "legalName": "CV. Saudagar Kaya Abadi",
   "url": "https://totebag.web.id",
   "logo": "https://totebag.web.id/favicon.svg",
   "image": "https://totebag.web.id/media/lifestyle-tote-bag-green-energy.webp",
@@ -60,6 +61,7 @@ function enrichSchemaFields(data: any): any {
       const type = item["@type"];
 
       if (type === "Organization" || type === "LocalBusiness") {
+        if (!item.legalName) item.legalName = "CV. Saudagar Kaya Abadi";
         if (!item.image) item.image = fallbackImage;
         if (!item.logo) item.logo = fallbackLogo;
         if (!item.address) {
@@ -94,7 +96,16 @@ function enrichSchemaFields(data: any): any {
   }
 }
 
+function hasOrganizationSchema(data: any): boolean {
+  if (!data) return false;
+  const check = (item: any): boolean => item && typeof item === "object" && (item["@type"] === "Organization" || item["@type"] === "LocalBusiness");
+  if (Array.isArray(data["@graph"])) return data["@graph"].some(check);
+  if (Array.isArray(data)) return data.some(check);
+  return check(data);
+}
+
 const finalJsonLd = jsonLd ? enrichSchemaFields(jsonLd) : organizationSchema;
+const shouldEmitOrganization = Boolean(jsonLd && !hasOrganizationSchema(finalJsonLd));
 ---
 
 <head>
@@ -130,4 +141,7 @@ const finalJsonLd = jsonLd ? enrichSchemaFields(jsonLd) : organizationSchema;
 
   <!-- Structured Data JSON-LD -->
   <script type="application/ld+json" set:html={JSON.stringify(finalJsonLd)} />
+  {shouldEmitOrganization && (
+    <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} />
+  )}
 </head>

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/layout/Breadcrumbs.astro';
+import CorporateProcurementSummary from '@/components/ui/CorporateProcurementSummary.astro';
 
 const breadcrumbs = [
   { name: 'Beranda', url: '/' },
@@ -305,7 +306,7 @@ const spunbondModels = [
             <span><strong class="text-success">✓</strong> Mulai Rp 4.500 / pcs (MOQ 100 pcs)</span>
             <span><strong class="text-success">✓</strong> Pilihan Press Ultrasonic &amp; Jahit Box</span>
             <span><strong class="text-success">✓</strong> Tersedia 20+ Pilihan Warna Kain</span>
-            <span><strong class="text-success">✓</strong> Kapasitas Produksi 20.000+ Pcs/Bulan</span>
+            <span><strong class="text-success">✓</strong> Melayani Pengadaan 500 – 5.000 Pcs</span>
           </div>
         </div>
 
@@ -350,6 +351,8 @@ const spunbondModels = [
           <span class="badge bg-light text-dark border px-3 py-2 rounded-pill small">MOQ Standar: 100 Pcs per Desain</span>
         </div>
       </div>
+
+      <CorporateProcurementSummary categoryName="Tote Bag Spunbond Custom" />
 
       <!-- Grid 4 Model Marketplace Cards -->
       <div class="row g-4 mb-5">

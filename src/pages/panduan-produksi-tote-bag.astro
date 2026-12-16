@@ -2,6 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/layout/Breadcrumbs.astro';
 import FAQAccordion from '@/components/ui/FAQAccordion.astro';
+import ProductionEstimateTable from '@/components/ui/ProductionEstimateTable.astro';
 import { getNaskahById } from '@/utils/naskah';
 import { getWhatsAppUrl, products } from '@/data/siteData';
 
@@ -218,6 +219,43 @@ const faqItems = naskah.faqs.map((f, i) => ({
                   <h3 class="h6 fw-bold mb-2">Pengemasan Kardus Kargo &amp; Labeling</h3>
                   <p class="small text-muted mb-0 flex-grow-1">
                     Setiap paket box dan tas disusun padat ke kardus karton bergelombang tebal, dilakban rapat menyeluruh, dan ditempel resi manifest ekspedisi untuk pengiriman ke seluruh kota.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Estimasi Produksi, Deadline, QC & Garansi, Repeat Order -->
+          <div class="my-5">
+            <ProductionEstimateTable headingLevel="h2" id="estimasi-produksi" />
+
+            <div class="row g-4 mt-2">
+              <div class="col-12">
+                <div class="p-4 rounded-4 bg-surface-alt border" id="kepastian-jadwal">
+                  <h2 class="h5 fw-bold text-dark mb-2">Kepastian Jadwal untuk Kebutuhan Acara Perusahaan</h2>
+                  <p class="text-muted mb-0" style="line-height: 1.75;">
+                    Memiliki deadline seminar, gathering atau agenda perusahaan? Sampaikan jumlah pesanan, spesifikasi dan tanggal barang dibutuhkan kepada admin. Tim kami akan membantu mengoordinasikan jadwal produksi sesuai kebutuhan dan mengonfirmasi kelayakan target waktu sebelum pemesanan.
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-12">
+                <div class="p-4 rounded-4 bg-surface-alt border" id="garansi-produk">
+                  <h2 class="h5 fw-bold text-dark mb-2">Quality Control dan Garansi Produk Cacat</h2>
+                  <p class="text-muted mb-2" style="line-height: 1.75;">
+                    Setiap pesanan melalui pemeriksaan kualitas sebelum pengiriman untuk membantu memastikan barang sesuai dengan spesifikasi yang disepakati. Apabila ditemukan produk cacat saat diterima, pelanggan dapat menghubungi admin untuk koordinasi penanganan berupa perbaikan atau penggantian. Pada kondisi tertentu, kami juga dapat menyediakan produk tambahan sebagai antisipasi sesuai kesepakatan pesanan.
+                  </p>
+                  <p class="small text-muted mb-0" style="line-height: 1.65;">
+                    Untuk mempermudah koordinasi, pelanggan dapat menyampaikan informasi pesanan, jumlah produk terdampak dan dokumentasi kondisi barang. Ketentuan penanganan dikonfirmasi bersama admin.
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-12">
+                <div class="p-4 rounded-4 bg-surface-alt border" id="repeat-order">
+                  <h2 class="h5 fw-bold text-dark mb-2">Repeat Order untuk Perusahaan</h2>
+                  <p class="text-muted mb-0" style="line-height: 1.75;">
+                    Perusahaan dapat mengajukan pemesanan ulang tote bag dengan spesifikasi sebelumnya. Hubungi admin dengan informasi pesanan terdahulu agar material, ukuran, warna dan desain branding dapat dikonfirmasi kembali sebelum produksi. Kesesuaian spesifikasi dan ketersediaan material perlu dipastikan pada saat pemesanan ulang.
                   </p>
                 </div>
               </div>

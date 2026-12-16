@@ -6,12 +6,14 @@ import PortfolioCard from '@/components/ui/PortfolioCard.astro';
 import FAQAccordion from '@/components/ui/FAQAccordion.astro';
 import ClientSlider from '@/components/ui/ClientSlider.astro';
 import TestimonialSection from '@/components/ui/TestimonialSection.astro';
-import { businessProfile, categories, products, portfolioItems, articles, faqs, getWhatsAppUrl } from '@/data/siteData';
+import { businessProfile, categories, products, portfolioItems, articles, faqs, getWhatsAppUrl, getCorporateWhatsAppUrl } from '@/data/siteData';
 
 const heroWaUrl = getWhatsAppUrl({
   notes: "Konsultasi dari Hero Beranda",
   sourcePage: "/"
 });
+
+const corpWaUrl = getCorporateWhatsAppUrl();
 
 const featuredProducts = products.slice(0, 4);
 const featuredPortfolio = portfolioItems.slice(0, 3);
@@ -25,7 +27,8 @@ const homeSchema = {
     {
       "@type": "Organization",
       "@id": "https://totebag.web.id/#organization",
-      "name": "Tote Bag Custom Malang",
+      "name": "Totebag.web.id",
+      "legalName": "CV. Saudagar Kaya Abadi",
       "url": "https://totebag.web.id",
       "logo": "https://totebag.web.id/favicon.svg",
       "image": "https://totebag.web.id/media/lifestyle-tote-bag-green-energy.webp",
@@ -162,6 +165,73 @@ const homeSchema = {
     title="Dipercaya Berbagai Brand &amp; Mitra Nasional"
     subtitle="Bukti kepuasan institusi BUMN, kampus perguruan tinggi, perbankan, dan korporat swasta yang mempercayakan pengadaan tote bag kepada kami."
   />
+
+  <!-- Keunggulan Pengadaan Tote Bag Corporate (Official B2B Section) -->
+  <section class="section-space bg-white border-top border-bottom" id="keunggulan-pengadaan">
+    <div class="container">
+      <div class="row justify-content-between align-items-end mb-4">
+        <div class="col-12 col-lg-8">
+          <span class="badge-accent mb-2">PENGADAAN SKALA B2B</span>
+          <h2 class="section-title mb-2">Keunggulan Pengadaan Tote Bag Corporate</h2>
+          <p class="text-muted mb-0" style="line-height: 1.7; font-size: 1rem;">
+            Untuk kebutuhan seminar, merchandise perusahaan dan kegiatan instansi, Totebag.web.id melayani pengadaan tote bag custom dalam jumlah 500 hingga 5.000 pcs. Tim kami membantu menyesuaikan spesifikasi, jadwal produksi dan kebutuhan branding perusahaan.
+          </p>
+        </div>
+      </div>
+
+      <div class="corp-advantages-grid mb-4">
+        <article class="p-4 rounded-4 bg-surface-alt border d-flex flex-column">
+          <h3 class="h6 fw-bold text-brand mb-2">Produksi Skala Besar</h3>
+          <p class="text-muted mb-0" style="font-size: 0.95rem; line-height: 1.65;">
+            Melayani pengadaan 500 hingga 5.000 pcs.
+          </p>
+        </article>
+
+        <article class="p-4 rounded-4 bg-surface-alt border d-flex flex-column">
+          <h3 class="h6 fw-bold text-brand mb-2">Legalitas Badan Usaha</h3>
+          <p class="text-muted mb-0" style="font-size: 0.95rem; line-height: 1.65;">
+            Bagian dari CV. Saudagar Kaya Abadi yang memiliki legalitas resmi.
+          </p>
+        </article>
+
+        <article class="p-4 rounded-4 bg-surface-alt border d-flex flex-column">
+          <h3 class="h6 fw-bold text-brand mb-2">Quality Control Sebelum Pengiriman</h3>
+          <p class="text-muted mb-0" style="font-size: 0.95rem; line-height: 1.65;">
+            Produk diperiksa sebelum dikirim untuk mengurangi risiko cacat.
+          </p>
+        </article>
+
+        <article class="p-4 rounded-4 bg-surface-alt border d-flex flex-column">
+          <h3 class="h6 fw-bold text-brand mb-2">Garansi Penanganan Produk Cacat</h3>
+          <p class="text-muted mb-0" style="font-size: 0.95rem; line-height: 1.65;">
+            Tersedia penanganan berupa perbaikan atau penggantian melalui koordinasi admin.
+          </p>
+        </article>
+      </div>
+
+      <div class="d-flex flex-wrap gap-3 align-items-center">
+        <a
+          href={corpWaUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-brand btn-lg px-4 fw-semibold d-inline-flex align-items-center gap-2"
+          style="min-height: 44px;"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.364 2.76 1.057 3.96L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326z"/>
+          </svg>
+          <span>Minta Penawaran Pengadaan</span>
+        </a>
+        <a
+          href="/panduan-produksi-tote-bag/#estimasi-produksi"
+          class="btn btn-brand-outline btn-lg px-4 fw-semibold d-inline-flex align-items-center"
+          style="min-height: 44px;"
+        >
+          Lihat Estimasi Produksi
+        </a>
+      </div>
+    </div>
+  </section>
 
   <!-- Kategori Bahan Section -->
   <section class="section-space bg-surface-alt">
@@ -579,3 +649,23 @@ const homeSchema = {
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .corp-advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  @media (max-width: 991.98px) {
+    .corp-advantages-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 575.98px) {
+    .corp-advantages-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

@@ -2,7 +2,8 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/layout/Breadcrumbs.astro';
 import FAQAccordion from '@/components/ui/FAQAccordion.astro';
-import { corporateFaqs, getWhatsAppUrl } from '@/data/siteData';
+import ProductionEstimateTable from '@/components/ui/ProductionEstimateTable.astro';
+import { corporateFaqs, getCorporateWhatsAppUrl } from '@/data/siteData';
 
 const breadcrumbs = [
   { name: 'Beranda', url: '/' },
@@ -10,10 +11,7 @@ const breadcrumbs = [
   { name: 'Tote Bag Perusahaan', url: '/tote-bag-perusahaan/' }
 ];
 
-const corpWaUrl = getWhatsAppUrl({
-  notes: "Konsultasi pengadaan tote bag perusahaan / corporate gift",
-  sourcePage: "/tote-bag-perusahaan/"
-});
+const corpWaUrl = getCorporateWhatsAppUrl();
 
 const schemaJson = {
   "@context": "https://schema.org",
@@ -394,8 +392,8 @@ const maintenanceSteps = [
 ---
 
 <BaseLayout
-  title="Tote Bag Perusahaan: Solusi Merchandise & Branding Korporat B2B"
-  description="Pengadaan tote bag perusahaan B2B untuk new hire onboarding kit, PR package VIP, gimmick pameran, dan gathering kantor. Pilihan bahan Kanvas, Drill, Blacu, dan Spunbond dengan faktur pajak resmi."
+  title="Tote Bag Perusahaan Custom untuk Pengadaan B2B"
+  description="Pengadaan tote bag custom perusahaan 500–5.000 pcs. Konsultasikan estimasi produksi, branding, deadline, quality control dan penawaran resmi."
   canonicalUrl="https://totebag.web.id/tote-bag-perusahaan/"
   ogImage="https://totebag.web.id/media/lifestyle-tote-bag-navy-batik.webp"
   jsonLd={schemaJson}
@@ -403,7 +401,7 @@ const maintenanceSteps = [
   <!-- Topbar Announcement Strip -->
   <aside class="corporate-topbar py-2 text-center text-white small" style="background-color: var(--brand-primary, #173F38);" aria-label="Informasi pengadaan korporat">
     <div class="container">
-      Pabrik &amp; Konveksi Tote Bag Perusahaan B2B • Faktur Pajak Resmi PPN • Free Mockup Desain &amp; Sampel Pra-Produksi • Kirim Seluruh Indonesia
+      Bagian dari CV. Saudagar Kaya Abadi • Kapasitas 500 – 5.000 Pcs • Quality Control Sebelum Pengiriman • Kirim Seluruh Indonesia
     </div>
   </aside>
 
@@ -415,8 +413,9 @@ const maintenanceSteps = [
       <a href="#paket-perusahaan" class="badge bg-white text-dark border text-decoration-none px-3 py-2 rounded-pill">6 Paket Pilihan Perusahaan</a>
       <a href="#karakteristik-material" class="badge bg-white text-dark border text-decoration-none px-3 py-2 rounded-pill">Karakteristik 4 Material</a>
       <a href="#teknik-cetak-branding" class="badge bg-white text-dark border text-decoration-none px-3 py-2 rounded-pill">Teknik Cetak &amp; Branding</a>
-      <a href="#panduan-perawatan" class="badge bg-white text-dark border text-decoration-none px-3 py-2 rounded-pill">Panduan Perawatan</a>
-      <a href="#rangkuman" class="badge bg-white text-dark border text-decoration-none px-3 py-2 rounded-pill">Rangkuman</a>
+      <a href="#estimasi-produksi" class="badge bg-white text-dark border text-decoration-none px-3 py-2 rounded-pill">Estimasi Produksi</a>
+      <a href="#garansi-produk" class="badge bg-white text-dark border text-decoration-none px-3 py-2 rounded-pill">QC &amp; Garansi</a>
+      <a href="#legalitas-vendor" class="badge bg-white text-dark border text-decoration-none px-3 py-2 rounded-pill">Legalitas Vendor</a>
       <a href="#faq" class="badge bg-white text-dark border text-decoration-none px-3 py-2 rounded-pill">FAQ B2B</a>
       <a href="#penawaran" class="badge badge-cta bg-brand text-white text-decoration-none px-3 py-2 rounded-pill shadow-sm">Minta Penawaran</a>
     </nav>
@@ -450,10 +449,10 @@ const maintenanceSteps = [
           </div>
 
           <div class="d-flex flex-wrap gap-3 text-muted small">
-            <span><strong class="text-success">✓</strong> Faktur Pajak PPN Resmi</span>
-            <span><strong class="text-success">✓</strong> Free Mockup Visual Digital</span>
-            <span><strong class="text-success">✓</strong> Sampel Pra-Produksi Sebelum Massal</span>
-            <span><strong class="text-success">✓</strong> Pengiriman Kargo Seluruh Indonesia</span>
+            <span><strong class="text-success">✓</strong> Legalitas CV. Saudagar Kaya Abadi</span>
+            <span><strong class="text-success">✓</strong> Kapasitas 500 – 5.000 Pcs</span>
+            <span><strong class="text-success">✓</strong> Quality Control Sebelum Pengiriman</span>
+            <span><strong class="text-success">✓</strong> Pengiriman Antarkota Terintegrasi</span>
           </div>
         </div>
 
@@ -968,6 +967,63 @@ const maintenanceSteps = [
     </div>
   </section>
 
+  <!-- SECTION: ESTIMASI PRODUKSI, DEADLINE, QC & GARANSI, REPEAT ORDER, LEGALITAS -->
+  <section class="section-space bg-white border-top" id="operasional-pengadaan">
+    <div class="container">
+      <div class="mb-5">
+        <ProductionEstimateTable headingLevel="h2" id="estimasi-produksi" />
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-6">
+          <div class="p-4 rounded-4 bg-surface-alt border h-100" id="kepastian-jadwal">
+            <span class="badge-accent mb-2">KOORDINASI DEADLINE</span>
+            <h2 class="h5 fw-bold text-dark mb-2">Kepastian Jadwal untuk Kebutuhan Acara Perusahaan</h2>
+            <p class="text-muted mb-0" style="line-height: 1.7;">
+              Memiliki deadline seminar, gathering atau agenda perusahaan? Sampaikan jumlah pesanan, spesifikasi dan tanggal barang dibutuhkan kepada admin. Tim kami akan membantu mengoordinasikan jadwal produksi sesuai kebutuhan dan mengonfirmasi kelayakan target waktu sebelum pemesanan.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <div class="p-4 rounded-4 bg-surface-alt border h-100" id="garansi-produk">
+            <span class="badge-accent mb-2">QC &amp; PENANGANAN CACAT</span>
+            <h2 class="h5 fw-bold text-dark mb-2">Quality Control dan Garansi Produk Cacat</h2>
+            <p class="text-muted mb-2" style="line-height: 1.7;">
+              Setiap pesanan melalui pemeriksaan kualitas sebelum pengiriman untuk membantu memastikan barang sesuai dengan spesifikasi yang disepakati. Apabila ditemukan produk cacat saat diterima, pelanggan dapat menghubungi admin untuk koordinasi penanganan berupa perbaikan atau penggantian. Pada kondisi tertentu, kami juga dapat menyediakan produk tambahan sebagai antisipasi sesuai kesepakatan pesanan.
+            </p>
+            <p class="small text-muted mb-0" style="line-height: 1.65;">
+              Untuk mempermudah koordinasi, pelanggan dapat menyampaikan informasi pesanan, jumlah produk terdampak dan dokumentasi kondisi barang. Ketentuan penanganan dikonfirmasi bersama admin.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <div class="p-4 rounded-4 bg-surface-alt border h-100" id="repeat-order">
+            <span class="badge-accent mb-2">PEMESANAN ULANG</span>
+            <h2 class="h5 fw-bold text-dark mb-2">Repeat Order untuk Perusahaan</h2>
+            <p class="text-muted mb-0" style="line-height: 1.7;">
+              Perusahaan dapat mengajukan pemesanan ulang tote bag dengan spesifikasi sebelumnya. Hubungi admin dengan informasi pesanan terdahulu agar material, ukuran, warna dan desain branding dapat dikonfirmasi kembali sebelum produksi. Kesesuaian spesifikasi dan ketersediaan material perlu dipastikan pada saat pemesanan ulang.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6">
+          <div class="p-4 rounded-4 bg-surface-alt border h-100" id="legalitas-vendor">
+            <span class="badge-accent mb-2">BADAN USAHA RESMI</span>
+            <h2 class="h5 fw-bold text-dark mb-2">Identitas dan Legalitas Vendor</h2>
+            <p class="text-muted mb-3" style="line-height: 1.7;">
+              Totebag.web.id merupakan bagian dari <strong>CV. Saudagar Kaya Abadi</strong>, badan usaha yang memiliki legalitas resmi. Untuk kebutuhan administrasi pengadaan dan dokumen pendukung, silakan berkoordinasi dengan admin.
+            </p>
+            <a href="/tentang-kami/" class="small fw-semibold text-brand text-decoration-underline">
+              Lihat Profil &amp; Legalitas Lengkap
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- SECTION 4: RANGKUMAN EKSEKUTIF & KESIMPULAN -->
   <section class="section-space" id="rangkuman">
     <div class="container">
@@ -1023,17 +1079,17 @@ const maintenanceSteps = [
   <section class="section-space-sm pt-0">
     <div class="container">
       <div class="p-4 rounded-4 bg-light border">
-        <h3 class="h5 fw-bold text-dark mb-3">Kelengkapan Administrasi Pengadaan Perusahaan</h3>
+        <h3 class="h5 fw-bold text-dark mb-3">Koordinasi Administrasi Pengadaan Perusahaan</h3>
         <p class="text-muted small mb-4">
-          Kami memahami standar kepatuhan tata kelola pengadaan korporat, BUMN, dan institusi pemerintahan:
+          Totebag.web.id merupakan bagian dari CV. Saudagar Kaya Abadi, badan usaha yang memiliki legalitas resmi. Untuk kelancaran administrasi pengadaan, tim kami siap berkoordinasi mengenai:
         </p>
         <div class="row g-3 small text-muted">
           <div class="col-12 col-md-4">
             <div class="d-flex align-items-start gap-2">
               <span class="text-success fw-bold">✓</span>
               <div>
-                <strong class="d-block text-dark">Faktur Pajak &amp; PPN</strong>
-                <span>Penerbitan e-Faktur PPN resmi lengkap dengan NPWP dan identitas perusahaan pemesan.</span>
+                <strong class="d-block text-dark">Dokumen Pendukung Pengadaan</strong>
+                <span>Koordinasikan kebutuhan dokumen administrasi pengadaan dan penawaran resmi langsung bersama admin.</span>
               </div>
             </div>
           </div>
@@ -1041,8 +1097,8 @@ const maintenanceSteps = [
             <div class="d-flex align-items-start gap-2">
               <span class="text-success fw-bold">✓</span>
               <div>
-                <strong class="d-block text-dark">SPK / Purchase Order (PO)</strong>
-                <span>Mendukung skema kerja sama bertanda tangan kontrak resmi dengan termin pembayaran B2B.</span>
+                <strong class="d-block text-dark">Konfirmasi Spesifikasi &amp; Jadwal</strong>
+                <span>Rincian material, ukuran, branding, serta estimasi waktu produksi 500–5.000 pcs dikonfirmasi tertulis sebelum produksi.</span>
               </div>
             </div>
           </div>
@@ -1051,7 +1107,7 @@ const maintenanceSteps = [
               <span class="text-success fw-bold">✓</span>
               <div>
                 <strong class="d-block text-dark">Sampel Mockup Pra-Produksi</strong>
-                <span>Persetujuan sampel fisik atau digital proofing sebelum proses potong dan jahit massal dimulai.</span>
+                <span>Persetujuan mockup digital atau sampel fisik sebelum proses potong dan jahit massal dimulai.</span>
               </div>
             </div>
           </div>
@@ -1066,7 +1122,7 @@ const maintenanceSteps = [
       <div class="max-w-75 mx-auto mb-4 text-center">
         <span class="badge-accent mb-2">TANYA JAWAB PENGADAAN</span>
         <h2 class="section-title mb-2">FAQ Pengadaan Totebag Perusahaan</h2>
-        <p class="section-subtitle mx-auto">Pertanyaan seputar faktur resmi, garansi produksi, pemilihan bahan, dan prosedur pemesanan.</p>
+        <p class="section-subtitle mx-auto">Pertanyaan seputar kapasitas produksi, legalitas usaha, estimasi pengerjaan, QC, garansi produk cacat, dan repeat order.</p>
       </div>
       <div class="max-w-75 mx-auto">
         <FAQAccordion items={corporateFaqs} accordionId="corporatePageFaq" />

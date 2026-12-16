@@ -56,11 +56,11 @@ const faqsUmum = faqs.filter(f => f.category === 'umum');
       <div class="row g-5">
         <div class="col-12 col-lg-8">
 
-          <!-- Kategori 1: Alur & Pemesanan -->
+          <!-- Kategori 1: Pengadaan, Produksi & Ketentuan MOQ -->
           <div class="mb-5">
             <h2 class="h5 fw-bold text-dark mb-3 d-flex align-items-center gap-2 pb-2 border-bottom">
               <span class="badge bg-success text-white">01</span>
-              <span>Seputar Pemesanan &amp; Ketentuan MOQ</span>
+              <span>Pengadaan, Produksi &amp; Ketentuan MOQ</span>
             </h2>
             <FAQAccordion items={faqsPemesanan} accordionId="faqGroupPemesanan" />
           </div>
@@ -83,11 +83,11 @@ const faqsUmum = faqs.filter(f => f.category === 'umum');
             <FAQAccordion items={faqsDesain} accordionId="faqGroupDesain" />
           </div>
 
-          <!-- Kategori 4: Pengiriman -->
+          <!-- Kategori 4: Pengiriman, QC & Garansi -->
           <div class="mb-5">
             <h2 class="h5 fw-bold text-dark mb-3 d-flex align-items-center gap-2 pb-2 border-bottom">
               <span class="badge bg-success text-white">04</span>
-              <span>Pengiriman Kargo &amp; Ekspedisi Luar Kota</span>
+              <span>Pengiriman Kargo, QC &amp; Garansi Produk</span>
             </h2>
             <FAQAccordion items={faqsUmum} accordionId="faqGroupUmum" />
           </div>
@@ -138,6 +138,12 @@ const faqsUmum = faqs.filter(f => f.category === 'umum');
             <div class="p-4 rounded-4 bg-white border shadow-sm">
               <h3 class="h6 fw-bold mb-3">Halaman Terkait:</h3>
               <div class="d-flex flex-column gap-2 small">
+                <a href="/tote-bag-perusahaan/" class="text-decoration-none text-dark py-1 hover-text-success border-bottom">
+                  &bull; Pengadaan Tote Bag Perusahaan B2B
+                </a>
+                <a href="/panduan-produksi-tote-bag/#estimasi-produksi" class="text-decoration-none text-dark py-1 hover-text-success border-bottom">
+                  &bull; Estimasi Waktu Produksi &amp; QC
+                </a>
                 <a href="/tote-bag/" class="text-decoration-none text-dark py-1 hover-text-success border-bottom">
                   &bull; Panduan Fundamental Tote Bag
                 </a>

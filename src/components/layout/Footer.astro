@@ -15,8 +15,11 @@ import { businessProfile, categories } from '@/data/siteData';
           </svg>
           <span class="fs-4 fw-bold text-white">Tote Bag</span>
         </div>
-        <p class="small text-white-50 pe-lg-4 mb-3">
+        <p class="small text-white-50 pe-lg-4 mb-2">
           Penyedia tote bag custom untuk kebutuhan pengadaan perusahaan, instansi pemerintah, kampus, dan event. Berbasis di Kota Malang dengan jangkauan pengiriman antarkota ke seluruh Indonesia.
+        </p>
+        <p class="small text-white pe-lg-4 mb-3">
+          {businessProfile.legalStatement}
         </p>
         <div class="d-flex flex-column gap-2 small">
           <div class="text-white">
@@ -93,7 +96,7 @@ import { businessProfile, categories } from '@/data/siteData';
         &copy; {new Date().getFullYear()} totebag.web.id. Hak cipta dilindungi undang-undang.
       </div>
       <div class="small text-white-50">
-        Vendor Tote Bag B2B Malang • Pengiriman Antarkota Terintegrasi
+        Bagian dari {businessProfile.legalEntity} • Pengiriman Antarkota Terintegrasi
       </div>
     </div>
   </div>
