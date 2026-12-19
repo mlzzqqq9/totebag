@@ -2516,6 +2516,21 @@ export const portfolioItems: PortfolioItem[] = [
 
 export const articles: Article[] = [
   {
+  "slug": "set-gimmixo-tote-bag-booth-activation-expo",
+  "title": "Tote Bag Booth Expo Pameran dengan Set GIMMIXO MOQ 100 pcs",
+  "excerpt": "Pilih tote bag booth expo pameran Set GIMMIXO berbahan Drill Nagata atau Dinir D300, lalu ajukan RFQ sebelum jadwal pameranmu tiba. Cek speknya.",
+  "directAnswer": "Tote bag giveaway booth expo dibawa pulang dan terus mempromosikan brand ketika bahannya kokoh, desainnya berupa ilustrasi yang disukai, dan mekanisme pembagiannya dikaitkan dengan scan QR atau pertukaran data kontak di booth.",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 menit baca",
+  "authorId": "m-maulana-ishaq",
+  "authorName": "M. Maulana Ishaq",
+  "category": "Corporate & B2B",
+  "imageUrl": "/media/set-gimmixo-tote-bag-booth-activation-expo-cover.webp",
+  "altText": "Dua tote bag non-woven biru dan hijau dengan desain gelombang di meja booth pameran, menggambarkan giveaway Set GIMMIXO untuk booth activation expo",
+  "tableOfContents": []
+},
+  {
   "slug": "tote-bag-kanvas-custom-perusahaan",
   "title": "Tote Bag Kanvas Custom Perusahaan untuk Pengadaan Kantor",
   "excerpt": "Pilih tote bag kanvas custom perusahaan sesuai bahan, ukuran, logo, jumlah dan jadwal produksi. Minta penawaran resmi dan mockup digital gratis.",
