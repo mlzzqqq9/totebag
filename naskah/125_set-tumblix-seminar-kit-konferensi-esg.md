@@ -109,6 +109,11 @@ Seminar kit konferensi ESG yang konsisten dengan pesan keberlanjutan disusun dar
       "mainEntityOfPage": "https://www.totebag.web.id/blog/set-tumblix-seminar-kit-konferensi-esg/",
       "image": "https://www.totebag.web.id/media/set-tumblix-seminar-kit-konferensi-esg-cover.webp",
       "keywords": "seminar kit konferensi ESG sustainability, seminar kit ramah lingkungan, tumbler stainless grafir laser, buku kraft daur ulang, pulpen bambu, tote bag canvas gusset 10 cm, zero waste event",
+      "author": {
+        "@type": "Organization",
+        "name": "ToteBag",
+        "url": "https://www.totebag.web.id/"
+      },
       "publisher": {
         "@type": "Organization",
         "name": "ToteBag",

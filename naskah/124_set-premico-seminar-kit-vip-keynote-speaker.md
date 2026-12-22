@@ -111,6 +111,11 @@ Paket kenang-kenangan yang pantas diberikan kepada keynote speaker atau pimpinan
       "mainEntityOfPage": "https://www.totebag.web.id/blog/set-premico-seminar-kit-vip-keynote-speaker/",
       "image": "https://www.totebag.web.id/media/set-premico-seminar-kit-vip-keynote-speaker-cover.webp",
       "keywords": "seminar kit VIP keynote speaker, souvenir pembicara seminar, tote bag heavy canvas furing, smart vacuum flask LED, binder kulit sintetis, hardbox pita satin, kenang-kenangan narasumber",
+      "author": {
+        "@type": "Organization",
+        "name": "ToteBag",
+        "url": "https://www.totebag.web.id/"
+      },
       "publisher": {
         "@type": "Organization",
         "name": "ToteBag",
