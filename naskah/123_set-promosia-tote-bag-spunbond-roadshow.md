@@ -111,6 +111,11 @@ Tote bag spunbond promosi massal yang tetap kuat dan rapi untuk roadshow ribuan 
       "mainEntityOfPage": "https://www.totebag.web.id/blog/set-promosia-tote-bag-spunbond-roadshow/",
       "image": "https://www.totebag.web.id/media/set-promosia-tote-bag-spunbond-roadshow-cover.webp",
       "keywords": "tote bag spunbond promosi massal, tote bag spunbond 100 gsm, goodie bag roadshow, tas promosi murah berkualitas, spunbond jahit box, totebag promosi, grosir tote bag",
+            "author": {
+        "@type": "Organization",
+        "name": "ToteBag",
+        "url": "https://www.totebag.web.id/"
+      },
       "publisher": {
         "@type": "Organization",
         "name": "ToteBag",

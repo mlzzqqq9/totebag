@@ -110,6 +110,11 @@ Tote bag CSR ramah lingkungan perusahaan yang layak dicantumkan dalam laporan ke
       "mainEntityOfPage": "https://www.totebag.web.id/blog/set-ecoventa-tote-bag-csr-esg/",
       "image": "https://www.totebag.web.id/media/set-ecoventa-tote-bag-csr-esg-cover.webp",
       "keywords": "tote bag CSR ramah lingkungan perusahaan, tote bag blacu greige, tinta water-based, merchandise ESG, kantong belanja ramah lingkungan, tote bag kain blacu, program CSR pengurangan plastik",
+            "author": {
+        "@type": "Organization",
+        "name": "ToteBag",
+        "url": "https://www.totebag.web.id/"
+      },
       "publisher": {
         "@type": "Organization",
         "name": "ToteBag",

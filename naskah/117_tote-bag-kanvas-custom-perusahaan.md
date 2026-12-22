@@ -95,6 +95,11 @@ Harga tote bag kanvas custom perusahaan ditentukan oleh jenis kain, ukuran, kons
       "mainEntityOfPage": "https://totebag.web.id/blog/tote-bag-kanvas-custom-perusahaan/",
       "image": "https://totebag.web.id/media/tote-bag-kanvas-custom-perusahaan-cover.webp",
       "keywords": "tote bag kanvas custom perusahaan, tote bag kanvas, tote bag canvas custom, tote bag kanvas polos, harga tote bag kanvas custom, vendor tote bag perusahaan, konveksi tote bag Malang, tote bag kanvas sablon logo, vendor tote bag kanvas untuk instansi dan BUMN",
+            "author": {
+        "@type": "Organization",
+        "name": "ToteBag",
+        "url": "https://www.totebag.web.id/"
+      },
       "publisher": {
         "@type": "Organization",
         "name": "ToteBag",

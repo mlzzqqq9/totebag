@@ -116,6 +116,11 @@ Tote bag booth expo pameran yang efektif dibuat dari bahan Drill Nagata atau Din
       "mainEntityOfPage": "https://www.totebag.web.id/blog/set-gimmixo-tote-bag-booth-activation-expo/",
       "image": "https://www.totebag.web.id/media/set-gimmixo-tote-bag-booth-activation-expo-cover.webp",
       "keywords": "tote bag booth expo pameran, merchandise pameran, tote bag dinir D300, kain drill nagata, giveaway booth expo, tote bag promosi brand, cetak totebag",
+            "author": {
+        "@type": "Organization",
+        "name": "ToteBag",
+        "url": "https://www.totebag.web.id/"
+      },
       "publisher": {
         "@type": "Organization",
         "name": "ToteBag",
