@@ -2515,6 +2515,21 @@ export const portfolioItems: PortfolioItem[] = [
 ];
 
 export const articles: Article[] = [
+  {
+  "slug": "set-canvora-seminar-kit-konferensi-bisnis",
+  "title": "Seminar Kit Konferensi Bisnis Korporat Set CANVORA MOQ 50",
+  "excerpt": "Seminar kit konferensi bisnis korporat Set CANVORA berisi tas canvas muat laptop 14 inci dan notebook A5. Minta simulasi biaya Anda hari ini.",
+  "directAnswer": "Seminar kit konferensi bisnis korporat yang tepat untuk peserta eksekutif berisi barang yang tetap berguna di kantor. Set CANVORA memadukan tote bag canvas muat laptop 14 inci, notebook hardcover A5, dan pulpen metal bergrafir.",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 menit baca",
+  "authorId": "m-maulana-ishaq",
+  "authorName": "M. Maulana Ishaq",
+  "category": "Corporate & B2B",
+  "imageUrl": "/media/set-canvora-seminar-kit-konferensi-bisnis-cover.webp",
+  "altText": "Seminar kit konferensi bisnis korporat berupa tote bag canvas berisi laptop, notebook hardcover, dan pulpen metal di meja lobi acara",
+  "tableOfContents": []
+},
 {
   "slug": "set-cordex-seminar-kit-diklat-bimtek",
   "title": "Seminar Kit Diklat Bimtek Kementerian Set CORDEX Dinir 600D",
