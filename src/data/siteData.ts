@@ -2515,6 +2515,21 @@ export const portfolioItems: PortfolioItem[] = [
 ];
 
 export const articles: Article[] = [
+{
+  "slug": "set-cordex-seminar-kit-diklat-bimtek",
+  "title": "Seminar Kit Diklat Bimtek Kementerian Set CORDEX Dinir 600D",
+  "excerpt": "Seminar kit diklat bimtek kementerian Set CORDEX berisi tas Dinir 600D, lanyard, agenda B5, dan pulpen stylus. MOQ 50 set, ajukan RFQ resmi.",
+  "directAnswer": "Set CORDEX memadukan tas Dinir 600D tahan cipratan, lanyard, agenda B5, dan pulpen stylus untuk pelatihan berhari-hari, dengan minimal pesanan 50 set.",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "6 menit baca",
+  "authorId": "m-maulana-ishaq",
+  "authorName": "M. Maulana Ishaq",
+  "category": "Corporate & B2B",
+  "imageUrl": "/media/set-cordex-seminar-kit-diklat-bimtek-cover.webp",
+  "altText": "Seminar kit diklat bimtek kementerian Set CORDEX berisi tas Dinir 600D hitam, lanyard dengan cardholder, agenda B5, dan pulpen stylus",
+  "tableOfContents": []
+},
   {
   "slug": "set-gimmixo-tote-bag-booth-activation-expo",
   "title": "Tote Bag Booth Expo Pameran dengan Set GIMMIXO MOQ 100 pcs",
