@@ -2515,6 +2515,21 @@ export const portfolioItems: PortfolioItem[] = [
 ];
 
 export const articles: Article[] = [
+{
+  "slug": "set-blakita-pucaco-seminar-kit-hemat",
+  "title": "Paket Seminar Kit Murah Berkualitas Set BLAKITA dan PUCACO",
+  "excerpt": "Paket seminar kit murah berkualitas untuk workshop kampus, bandingkan Set BLAKITA dan PUCACO mulai Rp12.500. Minta penawaran sesuai pagu Anda.",
+  "directAnswer": "Paket seminar kit murah berkualitas yang tetap terlihat profesional adalah Set BLAKITA untuk workshop kampus dan Set PUCACO untuk pelatihan massal.",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 menit baca",
+  "authorId": "m-maulana-ishaq",
+  "authorName": "M. Maulana Ishaq",
+  "category": "Corporate & B2B",
+  "imageUrl": "/media/set-blakita-pucaco-seminar-kit-hemat-cover.webp",
+  "altText": "Paket seminar kit murah berkualitas berupa tote bag blacu dengan notebook spiral dan tas spunbond biru dengan blocknote di meja registrasi kampus",
+  "tableOfContents": []
+},
   {
   "slug": "set-canvora-seminar-kit-konferensi-bisnis",
   "title": "Seminar Kit Konferensi Bisnis Korporat Set CANVORA MOQ 50",
