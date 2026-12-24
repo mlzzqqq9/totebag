@@ -2516,6 +2516,21 @@ export const portfolioItems: PortfolioItem[] = [
 
 export const articles: Article[] = [
 {
+  "slug": "pengadaan-tote-bag-perusahaan-konveksi-tangan-pertama",
+  "title": "Pengadaan Tote Bag Perusahaan dari Konveksi Tangan Pertama",
+  "excerpt": "Pengadaan tote bag perusahaan lebih terkendali lewat konveksi tangan pertama. Pakai checklist verifikasi vendor ini, lalu minta penawaran resmi.",
+  "directAnswer": "Pengadaan tote bag perusahaan sebaiknya langsung ke konveksi tangan pertama karena spesifikasi, sampel, dan jadwal dibahas dengan pihak yang mengerjakannya.",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 menit baca",
+  "authorId": "m-maulana-ishaq",
+  "authorName": "M. Maulana Ishaq",
+  "category": "Corporate & B2B",
+  "imageUrl": "/media/pengadaan-tote-bag-perusahaan-konveksi-tangan-pertama-cover.webp",
+  "altText": "Penjahit memeriksa jahitan tali tote bag kanvas polos di workshop untuk pengadaan tote bag perusahaan",
+  "tableOfContents": []
+},
+{
   "slug": "set-blakita-pucaco-seminar-kit-hemat",
   "title": "Paket Seminar Kit Murah Berkualitas Set BLAKITA dan PUCACO",
   "excerpt": "Paket seminar kit murah berkualitas untuk workshop kampus, bandingkan Set BLAKITA dan PUCACO mulai Rp12.500. Minta penawaran sesuai pagu Anda.",
