@@ -3,6 +3,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/layout/Breadcrumbs.astro';
 import FAQAccordion from '@/components/ui/FAQAccordion.astro';
 import { getBlogArticles, type NaskahItem } from '@/utils/naskah';
+import { chunkParagraphs, escapeText, mobileChunks } from '@/utils/readable';
 import { authors, products, getWhatsAppUrl } from '@/data/siteData';
 
 export async function getStaticPaths() {
@@ -232,9 +233,7 @@ const faqItems = naskah.faqs.map((f, idx) => ({
                 <span class="badge bg-success text-white">Ringkasan Inti</span>
                 <span class="fs-6">Poin Utama Panduan:</span>
               </div>
-              <p class="mb-0 text-muted" style="line-height: 1.75; font-size: 1.02rem;">
-                {naskah.directAnswer}
-              </p>
+              <p class="mb-0 text-muted" style="line-height: 1.75; font-size: 1.02rem;" set:html={mobileChunks(escapeText(naskah.directAnswer))} />
             </div>
           )}
 
@@ -259,7 +258,7 @@ const faqItems = naskah.faqs.map((f, idx) => ({
 
           <!-- Article Body HTML rendered from Markdown -->
           <div class="article-content-body d-flex flex-column gap-3 text-muted" style="line-height: 1.85; font-size: 1.05rem;">
-            <Fragment set:html={naskah.bodyHtml} />
+            <Fragment set:html={chunkParagraphs(naskah.bodyHtml)} />
           </div>
 
           <!-- Foto pendukung lama -->

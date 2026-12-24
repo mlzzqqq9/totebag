@@ -696,3 +696,11 @@ textarea:focus-visible {
     scroll-behavior: auto !important;
   }
 }
+
+/* Paragraf artikel turun ke baris baru tiap 1-2 kalimat */
+.para-chunk {
+  display: block;
+}
+.para-chunk + .para-chunk {
+  margin-top: 0.7em;
+}
