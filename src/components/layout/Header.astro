@@ -21,7 +21,7 @@ const waUrl = getWhatsAppUrl({ notes: "Penawaran via header", sourcePage: curren
     <div class="container-xl">
 
       <!-- LOGO -->
-      <a class="navbar-brand d-flex align-items-center gap-2" href="/" aria-label="ToteBag - Beranda">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="/" aria-label="ToteBag - Beranda" target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
           <rect width="36" height="36" rx="8" fill="#173F38"/>
           <path d="M12 16 C12 9, 24 9, 24 16" fill="none" stroke="#C18755" stroke-width="2.5" stroke-linecap="round"/>
@@ -51,7 +51,7 @@ const waUrl = getWhatsAppUrl({ notes: "Penawaran via header", sourcePage: curren
 
           <!-- 1. Beranda -->
           <li class="nav-item">
-            <a href="/" class={`nav-link nav-item-link ${isHome ? 'active' : ''}`}>Beranda</a>
+            <a href="/" class={`nav-link nav-item-link ${isHome ? 'active' : ''}`} target="_blank" rel="noopener">Beranda</a>
           </li>
 
           <!-- 2. Katalog & Custom (Dropdown) -->
@@ -61,34 +61,34 @@ const waUrl = getWhatsAppUrl({ notes: "Penawaran via header", sourcePage: curren
               href="/produk/"
               data-bs-toggle="dropdown"
               aria-expanded="false"
-            >
+             target="_blank" rel="noopener">
               Katalog Produk
             </a>
             <ul class="dropdown-menu nav-dropdown shadow-lg">
               <li class="dropdown-header text-uppercase fw-bold text-muted small px-3 py-1">Pilihan Bahan</li>
-              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/"><span class="dropdown-bullet"></span>Semua Katalog Produk</a></li>
-              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/tote-bag-canvas/"><span class="dropdown-bullet"></span>Tote Bag Canvas</a></li>
-              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/tote-bag-dinir-cordura/"><span class="dropdown-bullet"></span>Dinir D600 &amp; Cordura</a></li>
-              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/tote-bag-blacu/"><span class="dropdown-bullet"></span>Tote Bag Blacu</a></li>
-              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/tote-bag-spunbond/"><span class="dropdown-bullet"></span>Tote Bag Spunbond</a></li>
-              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/tote-bag-mika/"><span class="dropdown-bullet"></span>Mika Transparan PVC</a></li>
-              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/tote-bag-denim/"><span class="dropdown-bullet"></span>Denim Jeans Custom</a></li>
-              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/tote-bag-satin/"><span class="dropdown-bullet"></span>Satin Full Print Sublimasi</a></li>
+              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/" target="_blank" rel="noopener"><span class="dropdown-bullet"></span>Semua Katalog Produk</a></li>
+              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/tote-bag-canvas/" target="_blank" rel="noopener"><span class="dropdown-bullet"></span>Tote Bag Canvas</a></li>
+              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/tote-bag-dinir-cordura/" target="_blank" rel="noopener"><span class="dropdown-bullet"></span>Dinir D600 &amp; Cordura</a></li>
+              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/tote-bag-blacu/" target="_blank" rel="noopener"><span class="dropdown-bullet"></span>Tote Bag Blacu</a></li>
+              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/tote-bag-spunbond/" target="_blank" rel="noopener"><span class="dropdown-bullet"></span>Tote Bag Spunbond</a></li>
+              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/tote-bag-mika/" target="_blank" rel="noopener"><span class="dropdown-bullet"></span>Mika Transparan PVC</a></li>
+              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/tote-bag-denim/" target="_blank" rel="noopener"><span class="dropdown-bullet"></span>Denim Jeans Custom</a></li>
+              <li><a class="dropdown-item d-flex align-items-center gap-2" href="/produk/tote-bag-satin/" target="_blank" rel="noopener"><span class="dropdown-bullet"></span>Satin Full Print Sublimasi</a></li>
               <li><hr class="dropdown-divider my-2"></li>
               <li class="dropdown-header text-uppercase fw-bold text-muted small px-3 py-1">Custom &amp; Spesifikasi</li>
               <li>
-                <a class="dropdown-item d-flex align-items-center justify-content-between" href="/tote-bag-custom/">
+                <a class="dropdown-item d-flex align-items-center justify-content-between" href="/tote-bag-custom/" target="_blank" rel="noopener">
                   <span>Custom Sablon &amp; DTF</span>
                   <span class="badge bg-success-subtle text-success small">Populer</span>
                 </a>
               </li>
               <li>
-                <a class="dropdown-item" href="/tote-bag-wanita/">
+                <a class="dropdown-item" href="/tote-bag-wanita/" target="_blank" rel="noopener">
                   Tas Tote Bag Wanita &amp; Model
                 </a>
               </li>
               <li>
-                <a class="dropdown-item" href="/jenis-bahan-tote-bag/">
+                <a class="dropdown-item" href="/jenis-bahan-tote-bag/" target="_blank" rel="noopener">
                   Panduan Karakteristik Bahan
                 </a>
               </li>
@@ -102,35 +102,35 @@ const waUrl = getWhatsAppUrl({ notes: "Penawaran via header", sourcePage: curren
               href="/layanan/"
               data-bs-toggle="dropdown"
               aria-expanded="false"
-            >
+             target="_blank" rel="noopener">
               Layanan &amp; Solusi
             </a>
             <ul class="dropdown-menu nav-dropdown shadow-lg">
               <li class="dropdown-header text-uppercase fw-bold text-muted small px-3 py-1">Solusi Pengadaan B2B</li>
-              <li><a class="dropdown-item" href="/tote-bag-perusahaan/">Pengadaan Perusahaan &amp; HRD</a></li>
-              <li><a class="dropdown-item" href="/tote-bag-seminar/">Seminar, Kampus &amp; Event</a></li>
+              <li><a class="dropdown-item" href="/tote-bag-perusahaan/" target="_blank" rel="noopener">Pengadaan Perusahaan &amp; HRD</a></li>
+              <li><a class="dropdown-item" href="/tote-bag-seminar/" target="_blank" rel="noopener">Seminar, Kampus &amp; Event</a></li>
               <li><hr class="dropdown-divider my-2"></li>
               <li class="dropdown-header text-uppercase fw-bold text-muted small px-3 py-1">Panduan &amp; Standar</li>
-              <li><a class="dropdown-item" href="/harga-tote-bag-custom/">Estimasi Biaya &amp; Harga</a></li>
-              <li><a class="dropdown-item" href="/panduan-produksi-tote-bag/">Alur Produksi &amp; Standar QC</a></li>
+              <li><a class="dropdown-item" href="/harga-tote-bag-custom/" target="_blank" rel="noopener">Estimasi Biaya &amp; Harga</a></li>
+              <li><a class="dropdown-item" href="/panduan-produksi-tote-bag/" target="_blank" rel="noopener">Alur Produksi &amp; Standar QC</a></li>
               <li>
-                <a class="dropdown-item d-flex align-items-center justify-content-between" href="/cara-pesan/">
+                <a class="dropdown-item d-flex align-items-center justify-content-between" href="/cara-pesan/" target="_blank" rel="noopener">
                   <span>Alur &amp; Cara Pesan</span>
                   <span class="badge bg-light text-dark border small">6 Langkah</span>
                 </a>
               </li>
-              <li><a class="dropdown-item" href="/layanan/">Jangkauan Pengiriman Kargo Kota</a></li>
+              <li><a class="dropdown-item" href="/layanan/" target="_blank" rel="noopener">Jangkauan Pengiriman Kargo Kota</a></li>
             </ul>
           </li>
 
           <!-- 4. Portofolio -->
           <li class="nav-item">
-            <a href="/portofolio/" class={`nav-link nav-item-link ${isPortfolio ? 'active' : ''}`}>Portofolio</a>
+            <a href="/portofolio/" class={`nav-link nav-item-link ${isPortfolio ? 'active' : ''}`} target="_blank" rel="noopener">Portofolio</a>
           </li>
 
           <!-- 5. Blog -->
           <li class="nav-item">
-            <a href="/blog/" class={`nav-link nav-item-link ${isBlog ? 'active' : ''}`}>Blog</a>
+            <a href="/blog/" class={`nav-link nav-item-link ${isBlog ? 'active' : ''}`} target="_blank" rel="noopener">Blog</a>
           </li>
 
           <!-- 6. Tentang Kami (Dropdown) -->
@@ -140,17 +140,17 @@ const waUrl = getWhatsAppUrl({ notes: "Penawaran via header", sourcePage: curren
               href="/tentang-kami/"
               data-bs-toggle="dropdown"
               aria-expanded="false"
-            >
+             target="_blank" rel="noopener">
               Tentang
             </a>
             <ul class="dropdown-menu nav-dropdown dropdown-menu-end shadow-lg">
-              <li><a class="dropdown-item" href="/tentang-kami/">Profil Workshop &amp; Kapasitas</a></li>
-              <li><a class="dropdown-item" href="/tote-bag-custom-malang/">Vendor Tote Bag di Malang</a></li>
-              <li><a class="dropdown-item" href="/tote-bag/">Panduan Fundamental Tote Bag</a></li>
-              <li><a class="dropdown-item" href="/panduan-perawatan-tote-bag/">Panduan Perawatan Bahan</a></li>
-              <li><a class="dropdown-item" href="/faq/">FAQ Pemesanan</a></li>
+              <li><a class="dropdown-item" href="/tentang-kami/" target="_blank" rel="noopener">Profil Workshop &amp; Kapasitas</a></li>
+              <li><a class="dropdown-item" href="/tote-bag-custom-malang/" target="_blank" rel="noopener">Vendor Tote Bag di Malang</a></li>
+              <li><a class="dropdown-item" href="/tote-bag/" target="_blank" rel="noopener">Panduan Fundamental Tote Bag</a></li>
+              <li><a class="dropdown-item" href="/panduan-perawatan-tote-bag/" target="_blank" rel="noopener">Panduan Perawatan Bahan</a></li>
+              <li><a class="dropdown-item" href="/faq/" target="_blank" rel="noopener">FAQ Pemesanan</a></li>
               <li><hr class="dropdown-divider my-2"></li>
-              <li><a class="dropdown-item fw-semibold" href="/kontak/">Kontak &amp; Alamat Workshop</a></li>
+              <li><a class="dropdown-item fw-semibold" href="/kontak/" target="_blank" rel="noopener">Kontak &amp; Alamat Workshop</a></li>
             </ul>
           </li>
 
@@ -192,103 +192,103 @@ const waUrl = getWhatsAppUrl({ notes: "Penawaran via header", sourcePage: curren
   <div class="offcanvas-body d-flex flex-column p-0">
     <nav class="flex-grow-1 overflow-auto px-3 pt-3 pb-2">
 
-      <a href="/" class={`mobile-link ${isHome ? 'active' : ''}`}>
+      <a href="/" class={`mobile-link ${isHome ? 'active' : ''}`} target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
         <span>Beranda</span>
       </a>
 
       <div class="mobile-section-label">Katalog &amp; Custom</div>
-      <a href="/produk/" class="mobile-link">
+      <a href="/produk/" class="mobile-link" target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
         <span>Semua Produk</span>
       </a>
-      <a href="/produk/tote-bag-canvas/" class="mobile-link mobile-sub">
+      <a href="/produk/tote-bag-canvas/" class="mobile-link mobile-sub" target="_blank" rel="noopener">
         <span class="sub-dot"></span> Canvas Premium
       </a>
-      <a href="/produk/tote-bag-dinir-cordura/" class="mobile-link mobile-sub">
+      <a href="/produk/tote-bag-dinir-cordura/" class="mobile-link mobile-sub" target="_blank" rel="noopener">
         <span class="sub-dot"></span> Dinir &amp; Cordura
       </a>
-      <a href="/produk/tote-bag-blacu/" class="mobile-link mobile-sub">
+      <a href="/produk/tote-bag-blacu/" class="mobile-link mobile-sub" target="_blank" rel="noopener">
         <span class="sub-dot"></span> Blacu Natural
       </a>
-      <a href="/produk/tote-bag-spunbond/" class="mobile-link mobile-sub">
+      <a href="/produk/tote-bag-spunbond/" class="mobile-link mobile-sub" target="_blank" rel="noopener">
         <span class="sub-dot"></span> Spunbond Eco
       </a>
-      <a href="/produk/tote-bag-mika/" class="mobile-link mobile-sub">
+      <a href="/produk/tote-bag-mika/" class="mobile-link mobile-sub" target="_blank" rel="noopener">
         <span class="sub-dot"></span> Mika Transparan
       </a>
-      <a href="/produk/tote-bag-denim/" class="mobile-link mobile-sub">
+      <a href="/produk/tote-bag-denim/" class="mobile-link mobile-sub" target="_blank" rel="noopener">
         <span class="sub-dot"></span> Denim Jeans
       </a>
-      <a href="/produk/tote-bag-satin/" class="mobile-link mobile-sub">
+      <a href="/produk/tote-bag-satin/" class="mobile-link mobile-sub" target="_blank" rel="noopener">
         <span class="sub-dot"></span> Satin Full Print
       </a>
-      <a href="/tote-bag-custom/" class={`mobile-link mobile-sub ${isCustom ? 'active' : ''}`}>
+      <a href="/tote-bag-custom/" class={`mobile-link mobile-sub ${isCustom ? 'active' : ''}`} target="_blank" rel="noopener">
         <span class="sub-dot"></span> Custom Sablon &amp; DTF
       </a>
-      <a href="/tote-bag-wanita/" class="mobile-link mobile-sub">
+      <a href="/tote-bag-wanita/" class="mobile-link mobile-sub" target="_blank" rel="noopener">
         <span class="sub-dot"></span> Tas Tote Bag Wanita
       </a>
-      <a href="/jenis-bahan-tote-bag/" class="mobile-link mobile-sub">
+      <a href="/jenis-bahan-tote-bag/" class="mobile-link mobile-sub" target="_blank" rel="noopener">
         <span class="sub-dot"></span> Panduan Karakteristik Bahan
       </a>
 
       <div class="mobile-section-label mt-2">Layanan &amp; Solusi</div>
-      <a href="/tote-bag-perusahaan/" class="mobile-link">
+      <a href="/tote-bag-perusahaan/" class="mobile-link" target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M16 6h.01M8 10h.01M16 10h.01M8 14h.01M16 14h.01"/></svg>
         <span>Pengadaan Perusahaan &amp; HRD</span>
       </a>
-      <a href="/tote-bag-seminar/" class="mobile-link">
+      <a href="/tote-bag-seminar/" class="mobile-link" target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
         <span>Seminar, Event &amp; Kampus</span>
       </a>
-      <a href="/harga-tote-bag-custom/" class="mobile-link">
+      <a href="/harga-tote-bag-custom/" class="mobile-link" target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg>
         <span>Estimasi Biaya &amp; Harga</span>
       </a>
-      <a href="/panduan-produksi-tote-bag/" class="mobile-link">
+      <a href="/panduan-produksi-tote-bag/" class="mobile-link" target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
         <span>Alur Produksi &amp; Garansi</span>
       </a>
-      <a href="/cara-pesan/" class={`mobile-link ${isCaraPesan ? 'active' : ''}`}>
+      <a href="/cara-pesan/" class={`mobile-link ${isCaraPesan ? 'active' : ''}`} target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 11 3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
         <span>Alur &amp; Cara Pesan</span>
       </a>
-      <a href="/layanan/" class="mobile-link">
+      <a href="/layanan/" class="mobile-link" target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
         <span>Jangkauan Pengiriman Kota</span>
       </a>
 
       <div class="mobile-section-label mt-2">Portofolio &amp; Informasi</div>
-      <a href="/portofolio/" class={`mobile-link ${isPortfolio ? 'active' : ''}`}>
+      <a href="/portofolio/" class={`mobile-link ${isPortfolio ? 'active' : ''}`} target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
         <span>Portofolio Produksi</span>
       </a>
-      <a href="/blog/" class={`mobile-link ${isBlog ? 'active' : ''}`}>
+      <a href="/blog/" class={`mobile-link ${isBlog ? 'active' : ''}`} target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h10M6 10h10"/></svg>
         <span>Blog &amp; Panduan Tekstil</span>
       </a>
-      <a href="/tote-bag/" class="mobile-link">
+      <a href="/tote-bag/" class="mobile-link" target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
         <span>Fundamental Tote Bag</span>
       </a>
-      <a href="/panduan-perawatan-tote-bag/" class="mobile-link">
+      <a href="/panduan-perawatan-tote-bag/" class="mobile-link" target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         <span>Panduan Perawatan Bahan</span>
       </a>
-      <a href="/faq/" class="mobile-link">
+      <a href="/faq/" class="mobile-link" target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
         <span>FAQ Pemesanan</span>
       </a>
-      <a href="/tote-bag-custom-malang/" class="mobile-link">
+      <a href="/tote-bag-custom-malang/" class="mobile-link" target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
         <span>Vendor Tote Bag di Malang</span>
       </a>
-      <a href="/tentang-kami/" class={`mobile-link ${isTentang ? 'active' : ''}`}>
+      <a href="/tentang-kami/" class={`mobile-link ${isTentang ? 'active' : ''}`} target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
         <span>Tentang Workshop Kami</span>
       </a>
-      <a href="/kontak/" class={`mobile-link ${isKontak ? 'active' : ''}`}>
+      <a href="/kontak/" class={`mobile-link ${isKontak ? 'active' : ''}`} target="_blank" rel="noopener">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         <span>Kontak &amp; Alamat</span>
       </a>
