@@ -2516,6 +2516,21 @@ export const portfolioItems: PortfolioItem[] = [
 
 export const articles: Article[] = [
 {
+  "slug": "tote-bag-canvas-twill-12oz-off-white",
+  "title": "Tote Bag Kanvas Twill 12 oz untuk Merchandise Perusahaan",
+  "excerpt": "Tote bag kanvas twill 12 oz ukuran 30x40 cm cocok untuk merchandise kantor harian. Cek spesifikasi, harga, dan teknik cetak, lalu ajukan RFQ.",
+  "directAnswer": "Tote bag kanvas twill 12 oz ukuran 30x40 cm cukup kuat untuk merchandise korporat harian, dengan daya tahan beban hingga 10 kg menurut spesifikasi produknya.",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "7 menit baca",
+  "authorId": "m-maulana-ishaq",
+  "authorName": "M. Maulana Ishaq",
+  "category": "Corporate & B2B",
+  "imageUrl": "/media/tote-bag-canvas-twill-12oz-off-white-cover.webp",
+  "altText": "Tote bag kanvas twill 12 oz warna off-white berdiri di meja kayu dekat jendela dan tanaman hijau",
+  "tableOfContents": []
+},
+{
   "slug": "katalog-tote-bag-custom-premium-korporat",
   "title": "Katalog Tote Bag Custom Premium Sesuai Divisi Perusahaan",
   "excerpt": "Katalog tote bag custom premium untuk HR, marketing, CSR, dan direksi. Bandingkan bahan serta model, lalu minta price list korporat sekarang.",
