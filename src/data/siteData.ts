@@ -2516,6 +2516,21 @@ export const portfolioItems: PortfolioItem[] = [
 
 export const articles: Article[] = [
 {
+  "slug": "katalog-tote-bag-custom-premium-korporat",
+  "title": "Katalog Tote Bag Custom Premium Sesuai Divisi Perusahaan",
+  "excerpt": "Katalog tote bag custom premium untuk HR, marketing, CSR, dan direksi. Bandingkan bahan serta model, lalu minta price list korporat sekarang.",
+  "directAnswer": "Katalog tote bag custom premium paling mudah dipilih menurut penerimanya, seperti canvas untuk HR, dinir untuk tim lapangan, dan kombinasi kulit sintetis untuk direksi.",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "7 menit baca",
+  "authorId": "m-maulana-ishaq",
+  "authorName": "M. Maulana Ishaq",
+  "category": "Corporate & B2B",
+  "imageUrl": "/media/katalog-tote-bag-custom-premium-korporat-cover.webp",
+  "altText": "Empat model tote bag dalam katalog tote bag custom premium berjajar di lobi kantor, dari kanvas natural hingga kulit cokelat",
+  "tableOfContents": []
+},
+{
   "slug": "pengadaan-tote-bag-perusahaan-konveksi-tangan-pertama",
   "title": "Pengadaan Tote Bag Perusahaan dari Konveksi Tangan Pertama",
   "excerpt": "Pengadaan tote bag perusahaan lebih terkendali lewat konveksi tangan pertama. Pakai checklist verifikasi vendor ini, lalu minta penawaran resmi.",
