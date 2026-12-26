@@ -2516,6 +2516,21 @@ export const portfolioItems: PortfolioItem[] = [
 
 export const articles: Article[] = [
 {
+  "slug": "heavy-canvas-14oz-boxy-stand-up",
+  "title": "Tote Bag Kanvas Tebal 14 oz Boxy untuk Hadiah Klien Direksi",
+  "excerpt": "Tote bag kanvas tebal 14 oz model boxy berdiri tegak untuk hadiah direksi dan klien. Cek spesifikasi, finishing, serta harga, lalu minta sampel.",
+  "directAnswer": "Tote bag kanvas tebal 14 oz model boxy terlihat premium karena kainnya kaku dan alasnya lebar. Bentuknya tetap rapi saat diletakkan di meja.",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 menit baca",
+  "authorId": "m-maulana-ishaq",
+  "authorName": "M. Maulana Ishaq",
+  "category": "Corporate & B2B",
+  "imageUrl": "/media/heavy-canvas-14oz-boxy-stand-up-cover.webp",
+  "altText": "Tote bag kanvas tebal 14 oz model boxy warna abu tua berdiri tegak di meja rapat direksi",
+  "tableOfContents": []
+},
+{
   "slug": "tote-bag-canvas-twill-12oz-off-white",
   "title": "Tote Bag Kanvas Twill 12 oz untuk Merchandise Perusahaan",
   "excerpt": "Tote bag kanvas twill 12 oz ukuran 30x40 cm cocok untuk merchandise kantor harian. Cek spesifikasi, harga, dan teknik cetak, lalu ajukan RFQ.",
