@@ -2516,6 +2516,21 @@ export const portfolioItems: PortfolioItem[] = [
 
 export const articles: Article[] = [
 {
+  "slug": "tote-bag-canvas-marsoto-laptop-15-inci",
+  "title": "Tote Bag Laptop Kanvas 15 Inci Berbusa 5 mm untuk Karyawan",
+  "excerpt": "Tote bag laptop kanvas Marsoto memuat laptop 15,6 inci dengan busa 5 mm dan resleting YKK. Cek ukuran, harga, dan uji sampel, lalu konsultasi.",
+  "directAnswer": "Tote bag laptop kanvas dengan busa 5 mm cukup aman untuk membawa laptop kantor sehari-hari. Busanya meredam benturan ringan, tetapi tidak dirancang untuk menahan jatuh.",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "7 menit baca",
+  "authorId": "m-maulana-ishaq",
+  "authorName": "M. Maulana Ishaq",
+  "category": "Corporate & B2B",
+  "imageUrl": "/media/tote-bag-canvas-marsoto-laptop-15-inci-cover.webp",
+  "altText": "Tote bag laptop kanvas warna abu tua dengan resleting terbuka berisi laptop di atas meja kerja",
+  "tableOfContents": []
+},
+{
   "slug": "heavy-canvas-14oz-boxy-stand-up",
   "title": "Tote Bag Kanvas Tebal 14 oz Boxy untuk Hadiah Klien Direksi",
   "excerpt": "Tote bag kanvas tebal 14 oz model boxy berdiri tegak untuk hadiah direksi dan klien. Cek spesifikasi, finishing, serta harga, lalu minta sampel.",
